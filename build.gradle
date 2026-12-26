@@ -1,0 +1,80 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.147'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = "$mod_id-$minecraft_version"
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+    maven {
+        url = 'https://www.cursemaven.com'
+        content {
+            includeGroup 'curse.maven'
+        }
+    }
+}
+
+neoForge {
+    version = neo_version
+
+    parchment {
+        mappingsVersion = parchment_mappings_version
+        minecraftVersion = parchment_minecraft_version
+    }
+
+    runs {
+        client {
+            client()
+        }
+        server {
+            server()
+            programArgument '--nogui'
+        }
+    }
+
+    mods {
+        "$mod_id" {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+dependencies {
+    implementation 'curse.maven:placebo-283644:9153039'
+    implementation 'curse.maven:apotheosis-313970:10463756'
+    implementation 'curse.maven:apothic-attributes-898963:9006294'
+    runtimeOnly 'curse.maven:apothic-enchanting-1063926:9095862'
+    runtimeOnly 'curse.maven:emi-580555:8081408'
+
+    runtimeOnly 'curse.maven:vanillabackport-417430:9318571'
+    runtimeOnly 'curse.maven:platform-997634:9318519'
+    runtimeOnly 'curse.maven:hexerei-548599:6376510'
+    runtimeOnly 'curse.maven:mowzies-mobs-250498:7760267'
+    runtimeOnly 'curse.maven:geckolib-388172:9939003'
+    runtimeOnly 'curse.maven:myths-n-legends-1133244:9340385'
+    runtimeOnly 'curse.maven:terrablender-neoforge-940057:6054947'
+    runtimeOnly 'curse.maven:thaumaturge-1628024:9815157'
+    runtimeOnly 'curse.maven:lithostitched-936015:9170709'
+    runtimeOnly 'curse.maven:curios-309927:9806453'
+
+    compileOnly 'curse.maven:astages-1120180:8846327'
+}
+
+processResources {
+    var properties = [mod_id: mod_id, mod_name: mod_name, mod_version: mod_version, mod_license: mod_license]
+    inputs.properties properties
+    filesMatching('META-INF/neoforge.mods.toml') {
+        expand properties
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

@@ -1,0 +1,138 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "apothic_spoils:armor_compat",
+      "name": "mowziesmobs"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "mowziesmobs:umvuthana_mask_fury"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "mowziesmobs:umvuthana_mask_fear"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "mowziesmobs:umvuthana_mask_rage"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "mowziesmobs:umvuthana_mask_bliss"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "mowziesmobs:umvuthana_mask_misery"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "mowziesmobs:umvuthana_mask_faith"
+    }
+  ],
+  "type": "placebo:gear_set",
+  "weight": 60,
+  "chestplates": [
+    {
+      "stack": {
+        "id": "minecraft:leather_chestplate",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "leggings": [
+    {
+      "stack": {
+        "id": "minecraft:leather_leggings",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "boots": [
+    {
+      "stack": {
+        "id": "minecraft:leather_boots",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "helmets": [
+    {
+      "stack": {
+        "id": "mowziesmobs:umvuthana_mask_fury",
+        "count": 1
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "id": "mowziesmobs:umvuthana_mask_fear",
+        "count": 1
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "id": "mowziesmobs:umvuthana_mask_rage",
+        "count": 1
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "id": "mowziesmobs:umvuthana_mask_bliss",
+        "count": 1
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "id": "mowziesmobs:umvuthana_mask_misery",
+        "count": 1
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "id": "mowziesmobs:umvuthana_mask_faith",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "mainhands": [
+    {
+      "stack": {
+        "id": "minecraft:iron_sword",
+        "count": 1
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "id": "minecraft:iron_axe",
+        "count": 1
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "id": "minecraft:iron_pickaxe",
+        "count": 1
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "id": "minecraft:iron_shovel",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "tags": [
+    "haven_melee"
+  ]
+}

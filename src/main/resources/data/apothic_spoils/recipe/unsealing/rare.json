@@ -1,0 +1,10 @@
+{
+  "type": "apothic_spoils:unsealing",
+  "target": "apotheosis:rare",
+  "cost": {
+    "ingredient": {
+      "item": "apotheosis:timeworn_fabric"
+    },
+    "count": 3
+  }
+}

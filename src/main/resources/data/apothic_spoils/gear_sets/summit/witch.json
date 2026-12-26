@@ -1,0 +1,93 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "apothic_spoils:armor_compat",
+      "name": "hexerei"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "hexerei:witch_helmet"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "hexerei:mushroom_witch_hat"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "hexerei:witch_chestplate"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "hexerei:witch_boots"
+    }
+  ],
+  "type": "placebo:gear_set",
+  "weight": 60,
+  "helmets": [
+    {
+      "stack": {
+        "id": "hexerei:witch_helmet",
+        "count": 1
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "id": "hexerei:mushroom_witch_hat",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "chestplates": [
+    {
+      "stack": {
+        "id": "hexerei:witch_chestplate",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "boots": [
+    {
+      "stack": {
+        "id": "hexerei:witch_boots",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "mainhands": [
+    {
+      "stack": {
+        "id": "minecraft:diamond_sword",
+        "count": 1
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "id": "minecraft:diamond_axe",
+        "count": 1
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "id": "minecraft:diamond_pickaxe",
+        "count": 1
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "id": "minecraft:diamond_shovel",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "tags": [
+    "summit_melee"
+  ]
+}

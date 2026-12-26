@@ -1,0 +1,81 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "apothic_spoils:armor_compat",
+      "name": "thaumaturge"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "thaumaturge:thaumium_helm"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "thaumaturge:thaumium_chest"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "thaumaturge:thaumium_legs"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "thaumaturge:thaumium_boots"
+    }
+  ],
+  "type": "placebo:gear_set",
+  "weight": 50,
+  "helmets": [
+    {
+      "stack": {
+        "id": "thaumaturge:thaumium_helm",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "chestplates": [
+    {
+      "stack": {
+        "id": "thaumaturge:thaumium_chest",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "leggings": [
+    {
+      "stack": {
+        "id": "thaumaturge:thaumium_legs",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "boots": [
+    {
+      "stack": {
+        "id": "thaumaturge:thaumium_boots",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "mainhands": [
+    {
+      "stack": {
+        "id": "minecraft:bow",
+        "count": 1
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "id": "minecraft:crossbow",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "tags": [
+    "ascent_ranged"
+  ]
+}

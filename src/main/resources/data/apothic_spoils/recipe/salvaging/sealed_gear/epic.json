@@ -1,0 +1,21 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": {
+    "type": "neoforge:components",
+    "items": "apothic_spoils:sealed_gear",
+    "components": {
+      "apotheosis:rarity": "apotheosis:epic"
+    },
+    "strict": false
+  },
+  "outputs": [
+    {
+      "min_count": 1,
+      "max_count": 2,
+      "stack": {
+        "id": "apotheosis:arcane_sands",
+        "count": 1
+      }
+    }
+  ]
+}

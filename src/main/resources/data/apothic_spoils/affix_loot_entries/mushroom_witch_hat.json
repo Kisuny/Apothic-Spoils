@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "apothic_spoils:armor_compat",
+      "name": "hexerei"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "hexerei:mushroom_witch_hat"
+    }
+  ],
+  "type": "apotheosis:affix_loot_entry",
+  "stack": {
+    "id": "hexerei:mushroom_witch_hat",
+    "count": 1
+  },
+  "weights": {
+    "ascent": {
+      "weight": 3
+    },
+    "summit": {
+      "weight": 3
+    }
+  }
+}

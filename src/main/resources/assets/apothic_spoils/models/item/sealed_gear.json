@@ -1,0 +1,92 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "apothic_spoils:item/sealed_gear_uncommon_weapon"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "apothic_spoils:rarity": 0.0,
+                "apothic_spoils:kind": 0.1
+            },
+            "model": "apothic_spoils:item/sealed_gear_uncommon_weapon"
+        },
+        {
+            "predicate": {
+                "apothic_spoils:rarity": 0.0,
+                "apothic_spoils:kind": 0.2
+            },
+            "model": "apothic_spoils:item/sealed_gear_uncommon_armor"
+        },
+        {
+            "predicate": {
+                "apothic_spoils:rarity": 0.0,
+                "apothic_spoils:kind": 0.3
+            },
+            "model": "apothic_spoils:item/sealed_gear_uncommon_tool"
+        },
+        {
+            "predicate": {
+                "apothic_spoils:rarity": 0.1,
+                "apothic_spoils:kind": 0.1
+            },
+            "model": "apothic_spoils:item/sealed_gear_rare_weapon"
+        },
+        {
+            "predicate": {
+                "apothic_spoils:rarity": 0.1,
+                "apothic_spoils:kind": 0.2
+            },
+            "model": "apothic_spoils:item/sealed_gear_rare_armor"
+        },
+        {
+            "predicate": {
+                "apothic_spoils:rarity": 0.1,
+                "apothic_spoils:kind": 0.3
+            },
+            "model": "apothic_spoils:item/sealed_gear_rare_tool"
+        },
+        {
+            "predicate": {
+                "apothic_spoils:rarity": 0.2,
+                "apothic_spoils:kind": 0.1
+            },
+            "model": "apothic_spoils:item/sealed_gear_epic_weapon"
+        },
+        {
+            "predicate": {
+                "apothic_spoils:rarity": 0.2,
+                "apothic_spoils:kind": 0.2
+            },
+            "model": "apothic_spoils:item/sealed_gear_epic_armor"
+        },
+        {
+            "predicate": {
+                "apothic_spoils:rarity": 0.2,
+                "apothic_spoils:kind": 0.3
+            },
+            "model": "apothic_spoils:item/sealed_gear_epic_tool"
+        },
+        {
+            "predicate": {
+                "apothic_spoils:rarity": 0.3,
+                "apothic_spoils:kind": 0.1
+            },
+            "model": "apothic_spoils:item/sealed_gear_mythic_weapon"
+        },
+        {
+            "predicate": {
+                "apothic_spoils:rarity": 0.3,
+                "apothic_spoils:kind": 0.2
+            },
+            "model": "apothic_spoils:item/sealed_gear_mythic_armor"
+        },
+        {
+            "predicate": {
+                "apothic_spoils:rarity": 0.3,
+                "apothic_spoils:kind": 0.3
+            },
+            "model": "apothic_spoils:item/sealed_gear_mythic_tool"
+        }
+    ]
+}

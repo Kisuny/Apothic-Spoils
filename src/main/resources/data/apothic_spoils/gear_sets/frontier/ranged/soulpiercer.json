@@ -1,0 +1,81 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "apothic_spoils:armor_compat",
+      "name": "mythsandlegends"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "mythsandlegends:soulpiercer_helmet"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "mythsandlegends:soulpiercer_chestplate"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "mythsandlegends:soulpiercer_leggings"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "mythsandlegends:soulpiercer_boots"
+    }
+  ],
+  "type": "placebo:gear_set",
+  "weight": 50,
+  "helmets": [
+    {
+      "stack": {
+        "id": "mythsandlegends:soulpiercer_helmet",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "chestplates": [
+    {
+      "stack": {
+        "id": "mythsandlegends:soulpiercer_chestplate",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "leggings": [
+    {
+      "stack": {
+        "id": "mythsandlegends:soulpiercer_leggings",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "boots": [
+    {
+      "stack": {
+        "id": "mythsandlegends:soulpiercer_boots",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "mainhands": [
+    {
+      "stack": {
+        "id": "minecraft:bow",
+        "count": 1
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "id": "minecraft:crossbow",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "tags": [
+    "frontier_ranged"
+  ]
+}

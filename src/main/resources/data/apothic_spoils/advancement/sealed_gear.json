@@ -1,0 +1,14 @@
+{
+  "criteria": {
+    "found": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "apothic_spoils:sealed_gear"
+          }
+        ]
+      }
+    }
+  }
+}

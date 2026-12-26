@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "apothic_spoils:armor_compat",
+      "name": "hexerei"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "hexerei:witch_helmet"
+    }
+  ],
+  "type": "apotheosis:affix_loot_entry",
+  "stack": {
+    "id": "hexerei:witch_helmet",
+    "count": 1
+  },
+  "weights": {
+    "ascent": {
+      "weight": 3
+    },
+    "summit": {
+      "weight": 3
+    }
+  }
+}

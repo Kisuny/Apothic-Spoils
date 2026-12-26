@@ -1,0 +1,11 @@
+{
+  "type": "apothic_spoils:unsealing",
+  "target": "apothic_spoils:faded_scroll",
+  "cost": {
+    "ingredient": {
+      "item": "minecraft:lapis_lazuli"
+    },
+    "count": 3
+  },
+  "experience": 55
+}

@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "apothic_spoils:armor_compat",
+      "name": "thaumaturge"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "thaumaturge:thaumium_helm"
+    }
+  ],
+  "type": "apotheosis:affix_loot_entry",
+  "stack": {
+    "id": "thaumaturge:thaumium_helm",
+    "count": 1
+  },
+  "weights": {
+    "frontier": {
+      "weight": 5
+    },
+    "ascent": {
+      "weight": 3
+    }
+  }
+}

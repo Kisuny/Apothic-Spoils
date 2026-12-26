@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "apothic_spoils:armor_compat",
+      "name": "copper"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "minecraft:copper_chestplate"
+    }
+  ],
+  "type": "apotheosis:affix_loot_entry",
+  "stack": {
+    "id": "minecraft:copper_chestplate",
+    "count": 1
+  },
+  "weights": {
+    "haven": {
+      "weight": 10
+    },
+    "frontier": {
+      "weight": 4
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "apothic_spoils:armor_compat",
+      "name": "copper"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "minecraft:copper_helmet"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "minecraft:copper_chestplate"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "minecraft:copper_leggings"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "minecraft:copper_boots"
+    }
+  ],
+  "type": "placebo:gear_set",
+  "weight": 60,
+  "helmets": [
+    {
+      "stack": {
+        "id": "minecraft:copper_helmet",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "chestplates": [
+    {
+      "stack": {
+        "id": "minecraft:copper_chestplate",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "leggings": [
+    {
+      "stack": {
+        "id": "minecraft:copper_leggings",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "boots": [
+    {
+      "stack": {
+        "id": "minecraft:copper_boots",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "mainhands": [
+    {
+      "stack": {
+        "id": "minecraft:iron_sword",
+        "count": 1
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "id": "minecraft:iron_axe",
+        "count": 1
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "id": "minecraft:iron_pickaxe",
+        "count": 1
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "id": "minecraft:iron_shovel",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "tags": [
+    "frontier_melee"
+  ]
+}

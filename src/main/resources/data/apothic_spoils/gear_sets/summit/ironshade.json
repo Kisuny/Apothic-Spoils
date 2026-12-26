@@ -1,0 +1,95 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "apothic_spoils:armor_compat",
+      "name": "mythsandlegends"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "mythsandlegends:ironshade_helmet"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "mythsandlegends:ironshade_chestplate"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "mythsandlegends:ironshade_leggings"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "mythsandlegends:ironshade_boots"
+    }
+  ],
+  "type": "placebo:gear_set",
+  "weight": 60,
+  "helmets": [
+    {
+      "stack": {
+        "id": "mythsandlegends:ironshade_helmet",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "chestplates": [
+    {
+      "stack": {
+        "id": "mythsandlegends:ironshade_chestplate",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "leggings": [
+    {
+      "stack": {
+        "id": "mythsandlegends:ironshade_leggings",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "boots": [
+    {
+      "stack": {
+        "id": "mythsandlegends:ironshade_boots",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "mainhands": [
+    {
+      "stack": {
+        "id": "minecraft:diamond_sword",
+        "count": 1
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "id": "minecraft:diamond_axe",
+        "count": 1
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "id": "minecraft:diamond_pickaxe",
+        "count": 1
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "id": "minecraft:diamond_shovel",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "tags": [
+    "summit_melee"
+  ]
+}

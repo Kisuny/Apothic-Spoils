@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "apothic_spoils:armor_compat",
+      "name": "mythsandlegends"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "mythsandlegends:ironshade_helmet"
+    }
+  ],
+  "type": "apotheosis:affix_loot_entry",
+  "stack": {
+    "id": "mythsandlegends:ironshade_helmet",
+    "count": 1
+  },
+  "weights": {
+    "ascent": {
+      "weight": 6
+    },
+    "summit": {
+      "weight": 6
+    }
+  }
+}

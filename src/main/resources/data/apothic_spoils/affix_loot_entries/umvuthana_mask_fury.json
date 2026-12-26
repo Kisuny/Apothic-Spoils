@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "apothic_spoils:armor_compat",
+      "name": "mowziesmobs"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "mowziesmobs:umvuthana_mask_fury"
+    }
+  ],
+  "type": "apotheosis:affix_loot_entry",
+  "stack": {
+    "id": "mowziesmobs:umvuthana_mask_fury",
+    "count": 1
+  },
+  "weights": {
+    "haven": {
+      "weight": 2
+    }
+  }
+}

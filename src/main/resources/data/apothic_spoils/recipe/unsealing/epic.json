@@ -1,0 +1,10 @@
+{
+  "type": "apothic_spoils:unsealing",
+  "target": "apotheosis:epic",
+  "cost": {
+    "ingredient": {
+      "item": "apotheosis:luminous_crystal_shard"
+    },
+    "count": 3
+  }
+}

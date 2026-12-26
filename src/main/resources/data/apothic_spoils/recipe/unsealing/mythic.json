@@ -1,0 +1,10 @@
+{
+  "type": "apothic_spoils:unsealing",
+  "target": "apotheosis:mythic",
+  "cost": {
+    "ingredient": {
+      "item": "apotheosis:arcane_sands"
+    },
+    "count": 3
+  }
+}

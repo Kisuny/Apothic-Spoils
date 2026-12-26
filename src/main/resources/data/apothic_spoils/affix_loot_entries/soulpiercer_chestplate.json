@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "apothic_spoils:armor_compat",
+      "name": "mythsandlegends"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "mythsandlegends:soulpiercer_chestplate"
+    }
+  ],
+  "type": "apotheosis:affix_loot_entry",
+  "stack": {
+    "id": "mythsandlegends:soulpiercer_chestplate",
+    "count": 1
+  },
+  "weights": {
+    "frontier": {
+      "weight": 4
+    },
+    "ascent": {
+      "weight": 4
+    }
+  }
+}

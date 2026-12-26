@@ -1,0 +1,95 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "apothic_spoils:armor_compat",
+      "name": "mythsandlegends"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "mythsandlegends:winter_stalker_helmet"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "mythsandlegends:winter_stalker_chestplate"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "mythsandlegends:winter_stalker_leggings"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "mythsandlegends:winter_stalker_boots"
+    }
+  ],
+  "type": "placebo:gear_set",
+  "weight": 50,
+  "helmets": [
+    {
+      "stack": {
+        "id": "mythsandlegends:winter_stalker_helmet",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "chestplates": [
+    {
+      "stack": {
+        "id": "mythsandlegends:winter_stalker_chestplate",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "leggings": [
+    {
+      "stack": {
+        "id": "mythsandlegends:winter_stalker_leggings",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "boots": [
+    {
+      "stack": {
+        "id": "mythsandlegends:winter_stalker_boots",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "mainhands": [
+    {
+      "stack": {
+        "id": "minecraft:iron_sword",
+        "count": 1
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "id": "minecraft:iron_axe",
+        "count": 1
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "id": "minecraft:iron_pickaxe",
+        "count": 1
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "id": "minecraft:iron_shovel",
+        "count": 1
+      },
+      "weight": 10
+    }
+  ],
+  "tags": [
+    "frontier_melee"
+  ]
+}
